@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Parking System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <section class="card output-card">
+      <h2>Output</h2>
+      <pre id="outputPanel" class="output-panel">Ready. Enter details to begin.</pre>
+      <div class="output-actions">
+        <button id="clearOutputBtn" type="button">Clear Output</button>
+      </div>
+    </section>
+
+    <section class="card header-card">
+      <h1>E-Parking System</h1>
+    </section>
+
+    <section id="inputSection" class="card controls">
+      <div class="input-grid">
+        <div class="input-row">
+          <label for="name">Owner Name</label>
+          <input id="name" type="text" placeholder="Hassan" />
+        </div>
+
+        <div class="input-row">
+          <label for="vehicle">Vehicle Number</label>
+          <input id="vehicle" type="text" placeholder="TN09AB1234" />
+        </div>
+      </div>
+
+      <div class="input-row">
+        <label for="type">Select Vehicle Type</label>
+        <select id="type">
+          <option value="">Select Type</option>
+          <option value="CAR">Car</option>
+          <option value="BIKE">Bike</option>
+        </select>
+      </div>
+
+      <div class="button-grid">
+        <button id="parkBtn">Park</button>
+        <button id="removeBtn">Remove</button>
+        <button id="statusBtn">Status</button>
+        <button id="findBtn">Find Vehicle</button>
+        <button id="reportBtn">Report Vehicle</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Car Parking</h2>
+      <div id="carSlotsGrid" class="slots-grid"></div>
+    </section>
+
+    <section class="card">
+      <h2>Bike Parking</h2>
+      <div id="bikeSlotsGrid" class="slots-grid"></div>
+    </section>
+
+  </main>
+
+  <button id="backToTopBtn" class="back-to-top" type="button">↑ Back</button>
+  <script src="script.js"></script>
+</body>
+</html>
