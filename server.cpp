@@ -16,7 +16,7 @@
 struct VehicleRecord {
     std::string ownerName;
     std::string vehicleNumber;
-    std::string vehicleType;  // CAR or BIKE
+    std::string vehicleType;  // car or bike
     int slotNumber;
     std::string timestamp;
     std::string status;  // ACTIVE or REMOVED
